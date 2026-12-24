@@ -1,0 +1,144 @@
+[[LAL]]
+arch = "aarch64"
+git-tree-sha1 = "f567a7b6701f3238aa80e65d97435fa1158a0789"
+os = "macos"
+
+    [[LAL.download]]
+    sha256 = "ea5fcfa4dcb05b9f0b067bbb2b44670d9a6661b55b80fa4a59074c46e7b92fdb"
+    url = "https://github.com/JuliaBinaryWrappers/LAL_jll.jl/releases/download/LAL-v8.0.1+0/LAL.v8.0.1.aarch64-apple-darwin.tar.gz"
+[[LAL]]
+arch = "aarch64"
+git-tree-sha1 = "4d993db3bd086ee2eba65759324f02121ffeb97e"
+libc = "glibc"
+os = "linux"
+
+    [[LAL.download]]
+    sha256 = "6f56a510f34f32f271e95e460f239db8e8c079ec7ee1f656f3335834cf3a1b51"
+    url = "https://github.com/JuliaBinaryWrappers/LAL_jll.jl/releases/download/LAL-v8.0.1+0/LAL.v8.0.1.aarch64-linux-gnu.tar.gz"
+[[LAL]]
+arch = "aarch64"
+git-tree-sha1 = "a52c0c3c8175dab9e44cddc6475984daf542b9b5"
+libc = "musl"
+os = "linux"
+
+    [[LAL.download]]
+    sha256 = "544da0ff546dba45eae5e4d4ec70240ad3a258c5aba6246d14b142ea740cfb44"
+    url = "https://github.com/JuliaBinaryWrappers/LAL_jll.jl/releases/download/LAL-v8.0.1+0/LAL.v8.0.1.aarch64-linux-musl.tar.gz"
+[[LAL]]
+arch = "aarch64"
+git-tree-sha1 = "b24c26966a2b4147537296f19a9b5a78d4e52e45"
+os = "freebsd"
+
+    [[LAL.download]]
+    sha256 = "00c44cf66ef0954de2a6cc66064b61f4f5378c9dce3db9033adf6b6745f08ea2"
+    url = "https://github.com/JuliaBinaryWrappers/LAL_jll.jl/releases/download/LAL-v8.0.1+0/LAL.v8.0.1.aarch64-unknown-freebsd.tar.gz"
+[[LAL]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "778edc8862a5dc34a83c565d2e36b46646d4d11e"
+libc = "glibc"
+os = "linux"
+
+    [[LAL.download]]
+    sha256 = "39d25dd40901c9c279f692857eeb4bbb606122e233ac54da4f5633f79e74b6c6"
+    url = "https://github.com/JuliaBinaryWrappers/LAL_jll.jl/releases/download/LAL-v8.0.1+0/LAL.v8.0.1.armv6l-linux-gnueabihf.tar.gz"
+[[LAL]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "e66785f14b4d0d0d9f4fc2ccff553f83eee6275a"
+libc = "musl"
+os = "linux"
+
+    [[LAL.download]]
+    sha256 = "b4fcc0a233325b727d7b72e79b4d081abb07f94c4e7ee24d1d806b473818943e"
+    url = "https://github.com/JuliaBinaryWrappers/LAL_jll.jl/releases/download/LAL-v8.0.1+0/LAL.v8.0.1.armv6l-linux-musleabihf.tar.gz"
+[[LAL]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "4b25968564220035fe982c66932e13bdc859dc81"
+libc = "glibc"
+os = "linux"
+
+    [[LAL.download]]
+    sha256 = "b846f974c1307cf2cae1b3537851632bb6b9675c344f531db0300db1dbb7111a"
+    url = "https://github.com/JuliaBinaryWrappers/LAL_jll.jl/releases/download/LAL-v8.0.1+0/LAL.v8.0.1.armv7l-linux-gnueabihf.tar.gz"
+[[LAL]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "2f5855974d2945886870beccd4722dfb3e12ef0b"
+libc = "musl"
+os = "linux"
+
+    [[LAL.download]]
+    sha256 = "837243fd8bfbd9b436b790dfcbf9c64d2cab819c952907acd4cd57b85af3cc42"
+    url = "https://github.com/JuliaBinaryWrappers/LAL_jll.jl/releases/download/LAL-v8.0.1+0/LAL.v8.0.1.armv7l-linux-musleabihf.tar.gz"
+[[LAL]]
+arch = "i686"
+git-tree-sha1 = "be10282540beb7b457c2998766cd19b20710ac80"
+libc = "glibc"
+os = "linux"
+
+    [[LAL.download]]
+    sha256 = "3b287ba75c6649049c4d8018d33461fe397154d397776f2ef4db05724119dec0"
+    url = "https://github.com/JuliaBinaryWrappers/LAL_jll.jl/releases/download/LAL-v8.0.1+0/LAL.v8.0.1.i686-linux-gnu.tar.gz"
+[[LAL]]
+arch = "i686"
+git-tree-sha1 = "40b617b902ea5dc5f5b278542473335fe66c680d"
+libc = "musl"
+os = "linux"
+
+    [[LAL.download]]
+    sha256 = "5b0df3361b94ed8709f050451c5d46f4974dab8a8e2ae9ed42f81aeb3462116d"
+    url = "https://github.com/JuliaBinaryWrappers/LAL_jll.jl/releases/download/LAL-v8.0.1+0/LAL.v8.0.1.i686-linux-musl.tar.gz"
+[[LAL]]
+arch = "powerpc64le"
+git-tree-sha1 = "fa475eaf3b2c8cde3afd569964a85e7de6e2031c"
+libc = "glibc"
+os = "linux"
+
+    [[LAL.download]]
+    sha256 = "d0fde7fe38e09bbda1e15aae3a6e8c1c09bf9287126700a9da4a43e3bca2bc05"
+    url = "https://github.com/JuliaBinaryWrappers/LAL_jll.jl/releases/download/LAL-v8.0.1+0/LAL.v8.0.1.powerpc64le-linux-gnu.tar.gz"
+[[LAL]]
+arch = "riscv64"
+git-tree-sha1 = "8be55fea68a096e57dfaa0e4c646c2e71d767b36"
+libc = "glibc"
+os = "linux"
+
+    [[LAL.download]]
+    sha256 = "6fd05149e1b94a7c421e36c55e71cd76b77a70aba5ba1a9c6a0dfe377776e7f3"
+    url = "https://github.com/JuliaBinaryWrappers/LAL_jll.jl/releases/download/LAL-v8.0.1+0/LAL.v8.0.1.riscv64-linux-gnu.tar.gz"
+[[LAL]]
+arch = "x86_64"
+git-tree-sha1 = "088241944a74747ca34dc362a3852d3b74f3012c"
+os = "macos"
+
+    [[LAL.download]]
+    sha256 = "37f5c8e6493306a19ce650365c75f45edb6073c3db8d7c4f80fec5cb0c981a88"
+    url = "https://github.com/JuliaBinaryWrappers/LAL_jll.jl/releases/download/LAL-v8.0.1+0/LAL.v8.0.1.x86_64-apple-darwin.tar.gz"
+[[LAL]]
+arch = "x86_64"
+git-tree-sha1 = "6c8be1e87c29db57ab3d4ab448332e30580e8d40"
+libc = "glibc"
+os = "linux"
+
+    [[LAL.download]]
+    sha256 = "1da399deebc9ac75ce8f3c556f1a2bdfd2f6ba036e7c2af78ad32e1d5dc298b5"
+    url = "https://github.com/JuliaBinaryWrappers/LAL_jll.jl/releases/download/LAL-v8.0.1+0/LAL.v8.0.1.x86_64-linux-gnu.tar.gz"
+[[LAL]]
+arch = "x86_64"
+git-tree-sha1 = "82c3ccf1cc818f13a48bd02479b3cc16d77f4146"
+libc = "musl"
+os = "linux"
+
+    [[LAL.download]]
+    sha256 = "07ed44854262b181934295420f7242587f24315a6a14ec37abeb2826866f9e02"
+    url = "https://github.com/JuliaBinaryWrappers/LAL_jll.jl/releases/download/LAL-v8.0.1+0/LAL.v8.0.1.x86_64-linux-musl.tar.gz"
+[[LAL]]
+arch = "x86_64"
+git-tree-sha1 = "1d6ed07f8a00b503f14e0da5d98fd7310a3d4843"
+os = "freebsd"
+
+    [[LAL.download]]
+    sha256 = "0f4cd9eeb36d0db6d8bdfb2f04efa35f46d8f2672fd851106a98ba0e6218e717"
+    url = "https://github.com/JuliaBinaryWrappers/LAL_jll.jl/releases/download/LAL-v8.0.1+0/LAL.v8.0.1.x86_64-unknown-freebsd.tar.gz"

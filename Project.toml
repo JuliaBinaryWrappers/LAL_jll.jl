@@ -1,0 +1,22 @@
+version = "8.0.1+0"
+name = "LAL_jll"
+uuid = "887df9f4-3e83-5681-b3ef-70716b3a53eb"
+
+[deps]
+GSL_jll = "1b77fbbe-d8ee-58f0-85f9-836ddc23a7a4"
+Libdl = "8f399da3-3557-5675-b5ff-fb832c97cbdb"
+Zlib_jll = "83775a58-1f1d-513f-b197-d71354ab007a"
+HDF5_jll = "0234f1f7-429e-5d53-9886-15a909be8d59"
+JLLWrappers = "692b3bcd-3c85-4b1f-b108-f13ce0eb3210"
+Artifacts = "56f22d72-fd6d-98f1-02f0-08ddc0907c33"
+FFTW_jll = "f5851436-0d7a-5f13-b9de-f02708fd171a"
+
+[compat]
+GSL_jll = "2.8.1"
+Libdl = "< 0.0.1, 1"
+julia = "1.10"
+JLLWrappers = "1.7.0"
+HDF5_jll = "2.3.0"
+Zlib_jll = "1.2.12"
+Artifacts = "< 0.0.1, 1"
+FFTW_jll = "3.3.11"
